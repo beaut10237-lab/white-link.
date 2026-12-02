@@ -1,1 +1,15 @@
-
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta property="og:title" content="사진">
+<meta property="og:description" content=" ">
+<meta property="og:image" content="https://github.com/beaut10237-lab/white-link./blob/main/white.png?raw=true">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사진</title>
+</head>
+<body style="margin:0;background:white;">
+<a href="https://open.kakao.com/me/beaut"
+style="display:block;width:100vw;height:100vh;"></a>
+</body>
+</html>
